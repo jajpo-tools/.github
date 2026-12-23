@@ -19,6 +19,13 @@
 - [Free Invoice Generator](https://jajpo.com/getting-paid/invoice-generator/): a PDF invoice with no sign-up
 - [All tools](https://jajpo.com/all-tools/)
 
+### Guides
+
+- [How to file taxes as a freelancer](https://jajpo.com/taxes/how-to-file-taxes-as-a-freelancer/)
+- [Freelance tax deductions](https://jajpo.com/taxes/freelance-tax-deductions/)
+- [How to get paid as a freelancer](https://jajpo.com/getting-paid/how-to-get-paid-as-a-freelancer/)
+- [Freelance budget template](https://jajpo.com/getting-paid/freelance-budget-template/)
+
 ### How we build
 
 - **Official figures:** from the IRS and the Social Security Administration, with sources listed on every tool.
